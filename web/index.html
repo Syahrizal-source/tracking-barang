@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta content="IE=Edge" http-equiv="X-UA-Compatible" />
+    <meta name="description" content="A new Flutter project." />
+    <title>tracking_barang</title>
+    <link rel="manifest" href="manifest.json" />
+
+    <!-- Tambahkan script Firebase di sini -->
+    <script type="module">
+      import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
+      import { getFirestore } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
+
+      const firebaseConfig = {
+        apiKey: "AIzaSyA5dv8fxRCOkuRBE9j8Q1Vx2fdkg_mCt_o",
+        authDomain: "tracking-barang-84e49.firebaseapp.com",
+        projectId: "tracking-barang-84e49",
+        storageBucket: "tracking-barang-84e49.firebasestorage.app",
+        messagingSenderId: "883416413611",
+        appId: "1:883416413611:web:7bceeef085d89ab5950eee",
+      };
+
+      const app = initializeApp(firebaseConfig);
+      const db = getFirestore(app);
+    </script>
+    <!-- Akhir script Firebase -->
+  </head>
+  <body>
+    <script src="flutter_bootstrap.js" async></script>
+  </body>
+</html>
